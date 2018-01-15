@@ -4,11 +4,12 @@ Pooi
 
 User manual
 -----------
-- [[Basic usage|BasicUsage]].
-- [[Trait objects|TraitObjs]].
-- <a href="https://www.youtube.com/watch?v=mLu3VSrlwIg&list=PLqgK8lsizKAzuuvSjfWd8iwoHsBGhY2ak">Pooi videos</a>.
+- [[Basic usage|BasicUsage]]
+- [[Trait objects|TraitObjs]]
+- <a target="_blank" ref="https://www.youtube.com/watch?v=mLu3VSrlwIg&list=PLqgK8lsizKAzuuvSjfWd8iwoHsBGhY2ak">Pooi videos</a>
 
 Reference
 ---------
-- [[API for communications with the operating system|OsObjs]].
-- [[General purpose API (library objects)|LibObjs]].
+- [[Object's API|ObjAPI]]
+- [[Operating System API|OsObjs]]
+- [[General purpose API (library objects)|LibObjs]]
