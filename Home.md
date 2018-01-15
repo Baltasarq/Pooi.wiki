@@ -5,6 +5,7 @@ Pooi
 User manual
 -----------
 - [[Basic usage|BasicUsage]].
+- [[Trait objects|TraitObjs]].
 - <a href="https://www.youtube.com/watch?v=mLu3VSrlwIg&list=PLqgK8lsizKAzuuvSjfWd8iwoHsBGhY2ak">Pooi videos</a>.
 
 Reference
