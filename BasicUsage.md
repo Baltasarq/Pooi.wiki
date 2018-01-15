@@ -1,6 +1,6 @@
 Basic Usage
 ===========
-**Pooi** is an interpreter, thus responding to the behaviour of a REPL (<a href="https://en.wikipedia.org/wiki/Read–eval–print_loop">Read-Eval-Print loop</a>).
+**Pooi** is an interpreter, thus responding to the behaviour of a REPL (<a target="_blank" href="https://en.wikipedia.org/wiki/Read–eval–print_loop">Read-Eval-Print loop</a>).
 
 **Pooi** does only understand messages to objects, employing its own syntax, as shown below.
 
@@ -42,10 +42,10 @@ The *str* message converts the info present in the object to a single string. Th
 
     > Point list
     Point: Object = {
-	str  = {: ( ( ( self.x str ) + ", " ) + ( self.y str ) ); }
+        str  = {: ( ( ( self.x str ) + ", " ) + ( self.y str ) ); }
         moveTo a b = {a b : ( self set "x" a ); ( self set "y" b ); }
-	x: Int = 0
-	y: Int = 0
+        x: Int = 0
+        y: Int = 0
     }
 
     > Point
